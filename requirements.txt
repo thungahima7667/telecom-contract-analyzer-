@@ -1,1 +1,12 @@
-ECHO is on.
+numpy
+pandas
+scikit-learn
+faiss-cpu
+sentence-transformers
+transformers
+torch
+PyPDF2
+spacy
+nltk
+jsonlines
+tqdm
